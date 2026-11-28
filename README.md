@@ -36,49 +36,44 @@ GitHub: jewelkachappilly-oss
 
 
 
-\## Application Screenshots
+## Application Screenshots
 
+### 1. Public Landing Page
 
+![Public Landing Page](screenshots/main.png)
 
-\### Public Landing Page
+### 2. Authentication Gateway
 
-!\[Home Page](screenshots/home.png)
+![Authentication Gateway](screenshots/two.png)
 
+### 3. Citizen Login
 
+![Citizen Login](screenshots/ninen.png)
 
-\### Citizen Login
+### 4. Citizen Dashboard
 
-!\[Login](screenshots/login.png)
+![Citizen Dashboard](screenshots/seven.png)
 
+### 5. New Complaint Submission
 
+![New Complaint](screenshots/eight.png)
 
-\### Citizen Dashboard
+### 6. Complaint Details
 
-!\[Citizen Dashboard](screenshots/citizen-dashboard.png)
+![Complaint Details](screenshots/four.png)
 
+### 7. Officer Dashboard
 
+![Officer Dashboard](screenshots/five.png)
 
-\### Complaint Submission
+### 8. Admin Dashboard
 
-!\[New Complaint](screenshots/new-complaint.png)
+![Admin Dashboard](screenshots/one.png)
 
+### 9. Document Verification
 
+![Document Verification](screenshots/three.png)
 
-\### Officer Dashboard
+### 10. Profile and Language Settings
 
-!\[Officer Dashboard](screenshots/officer-dashboard.png)
-
-
-
-\### Admin Dashboard
-
-!\[Admin Dashboard](screenshots/admin-dashboard.png)
-
-
-
-\### AI Civic Assistant
-
-!\[AI Assistant](screenshots/ai-assistant.png)
-
-
-
+![Profile Settings](screenshots/six.png)

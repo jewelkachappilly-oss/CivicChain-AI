@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>പൊതുജന പരാതി / Public Grievance Petition (A4 Format)</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Manjari:wght@400;700&display=swap');
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #f1f5f9;
+      font-family: 'Manjari', 'Nirmala UI', 'Kartika', 'Arial Unicode MS', sans-serif;
+      color: #0f172a;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 24px;
+    }
+
+    .toolbar {
+      width: 210mm;
+      max-width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 18px;
+    }
+
+    .btn {
+      background-color: #2563eb;
+      color: white;
+      border: none;
+      padding: 10px 22px;
+      font-size: 14px;
+      font-weight: 700;
+      border-radius: 10px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
+      transition: all 0.2s;
+      text-decoration: none;
+    }
+
+    .btn:hover {
+      background-color: #1d4ed8;
+      transform: translateY(-1px);
+    }
+
+    .btn-outline {
+      background-color: white;
+      color: #334155;
+      border: 1px solid #cbd5e1;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    }
+    .btn-outline:hover {
+      background-color: #f8fafc;
+    }
+
+    /* Standard A4 Paper Dimensions (210mm x 297mm) */
+    .a4-page {
+      width: 210mm;
+      min-height: 297mm;
+      padding: 26mm 22mm 22mm 22mm;
+      background: white;
+      box-shadow: 0 12px 36px rgba(0, 0, 0, 0.12);
+      border-radius: 4px;
+      position: relative;
+      line-height: 1.8;
+      font-size: 15px;
+      border: 1px solid #e2e8f0;
+    }
+
+    /* Official Government Letterhead Header */
+    .header-seal {
+      text-align: center;
+      border-bottom: 2px solid #0f172a;
+      padding-bottom: 14px;
+      margin-bottom: 22px;
+    }
+
+    .header-title {
+      font-size: 22px;
+      font-weight: 700;
+      color: #0f172a;
+      letter-spacing: 0.5px;
+    }
+
+    .header-sub {
+      font-size: 12px;
+      color: #475569;
+      font-weight: 700;
+      margin-top: 3px;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+    }
+
+    .two-col {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 20px;
+    }
+
+    .bold-label {
+      font-weight: 700;
+      color: #0f172a;
+    }
+
+    .subject-card {
+      background-color: #f8fafc;
+      border-left: 5px solid #2563eb;
+      border-top: 1px solid #e2e8f0;
+      border-right: 1px solid #e2e8f0;
+      border-bottom: 1px solid #e2e8f0;
+      padding: 14px 18px;
+      margin: 22px 0;
+      border-radius: 0 8px 8px 0;
+    }
+
+    .subject-text {
+      font-weight: 700;
+      color: #1e3a8a;
+      font-size: 15.5px;
+      line-height: 1.6;
+    }
+
+    .petition-body {
+      text-align: justify;
+      margin-bottom: 28px;
+    }
+
+    .petition-body p {
+      margin-bottom: 14px;
+      text-indent: 32px;
+    }
+
+    .sign-area {
+      margin-top: 35px;
+      display: flex;
+      justify-content: flex-end;
+      text-align: right;
+    }
+
+    .signature-line {
+      display: inline-block;
+      min-width: 200px;
+      border-top: 1px dashed #64748b;
+      margin-top: 50px;
+      padding-top: 6px;
+      font-size: 13.5px;
+      color: #334155;
+    }
+
+    .footer-note {
+      position: absolute;
+      bottom: 12mm;
+      left: 22mm;
+      right: 22mm;
+      text-align: center;
+      font-size: 11px;
+      color: #94a3b8;
+      border-top: 1px solid #e2e8f0;
+      padding-top: 8px;
+    }
+
+    @media print {
+      body {
+        background: transparent;
+        padding: 0;
+      }
+      .toolbar {
+        display: none !important;
+      }
+      .a4-page {
+        box-shadow: none;
+        margin: 0;
+        width: 100%;
+        min-height: 100vh;
+        border: none;
+        border-radius: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="toolbar no-print">
+    <div style="font-weight: 800; color: #0f172a; font-size: 16px;">
+      📄 Kerala Public Grievance Petition (A4 Format)
+    </div>
+    <div style="display: flex; gap: 10px;">
+      <a class="btn btn-outline" href="/">
+        &larr; Return to Portal
+      </a>
+      <button class="btn" onclick="window.print()">
+        🖨️ Print to A4 / Save PDF
+      </button>
+    </div>
+  </div>
+
+  <div class="a4-page">
+    
+    <!-- Top Official Header -->
+    <div class="header-seal">
+      <div class="header-title">പൊതുജന പരാതി / നിവേദനം</div>
+      <div class="header-sub">PUBLIC GRIEVANCE PETITION • GOVT. OF KERALA</div>
+    </div>
+
+    <!-- From & Date Details -->
+    <div class="two-col">
+      <div style="max-width: 60%;">
+        <div class="bold-label">അപേക്ഷകൻ / From:</div>
+        <div style="font-weight: 600;">കെ. ജെ. ജുവൽ (Jewel K Joy)</div>
+        <div>ഹൗസ് നമ്പർ: 14/280, സന്തോഷ് നഗർ,</div>
+        <div>കാക്കനാട്, കൊച്ചി, എറണാകുളം (Ernakulam)</div>
+        <div>പിൻകോഡ്: 682030 | ഫോൺ: 9847123456</div>
+      </div>
+
+      <div style="text-align: right;">
+        <div><span class="bold-label">സ്ഥലം / Place:</span> കാക്കനാട് (Kakkanad)</div>
+        <div><span class="bold-label">തീയതി / Date:</span> 17/09/2026</div>
+        <div><span class="bold-label">ജില്ല / District:</span> എറണാകുളം (Ernakulam)</div>
+      </div>
+    </div>
+
+    <!-- To Address -->
+    <div style="margin-bottom: 18px;">
+      <div class="bold-label">സ്വീകർത്താവ് / To:</div>
+      <div style="font-weight: 600;">അസിസ്റ്റന്റ് എക്സിക്യൂട്ടീവ് എഞ്ചിനീയർ (Assistant Executive Engineer),</div>
+      <div style="font-weight: 700; color: #1e40af;">പൊതുമരാമത്ത് വകുപ്പ് - PWD നിരത്തു വിഭാഗം (Public Works Department),</div>
+      <div>സിവിൽ സ്റ്റേഷൻ, കാക്കനാട്, എറണാകുളം ജില്ല (Ernakulam).</div>
+    </div>
+
+    <!-- Subject -->
+    <div class="subject-card">
+      <span class="bold-label">വിഷയം / Subject: </span>
+      <span class="subject-text">
+        കാക്കനാട് ഇൻഫോപാർക്ക് പ്രധാന റോഡിലെ അപകടകരമായ കുഴികൾ അടിയന്തിരമായി അടച്ചു പുതിയ ടാറിംഗ് നടത്തുന്നതിനായുള്ള പരാതി (Urgent Pothole Repair & Road Resurfacing on Kakkanad InfoPark Road).
+      </span>
+    </div>
+
+    <!-- Salutation & Body -->
+    <div>
+      <div class="bold-label" style="margin-bottom: 10px;">ബഹുമാനപ്പെട്ട സർ (Respected Sir),</div>
+      
+      <div class="petition-body">
+        <p>
+          ഞാൻ കാക്കനാട് സന്തോഷ് നഗറിലെ സ്ഥിരതാമസക്കാരനാണ്. കാക്കനാട് സീപോർട്ട്-എയർപോർട്ട് റോഡിൽ ഇൻഫോപാർക്ക് എക്സ്പ്രസ്സ്‌വേ ജംഗ്ഷന് സമീപം (Near InfoPark Expressway Junction, Kakkanad) കഴിഞ്ഞ രണ്ടാഴ്ചയായി റോഡിൽ രൂപപ്പെട്ടിട്ടുള്ള വലിയ കുഴികൾ കാരണം കാൽനടയാത്രക്കാരും ഇരുചക്രവാഹന യാത്രക്കാരും നിരന്തരം അപകടങ്ങളിൽ പെടുകയാണ്.
+        </p>
+
+        <p>
+          മഴക്കാലമായതോടെ ഈ കുഴികളിൽ വെള്ളം കെട്ടിക്കിടക്കുകയും വാഹനങ്ങളുടെ ടയറുകൾ ആഴത്തിൽ താഴ്ന്നുപോയി വലിയ ഗതാഗതക്കുരുക്ക് ഉണ്ടാവുകയും ചെയ്യുന്നു. കഴിഞ്ഞ ഒരാഴ്ചയ്ക്കുള്ളിൽ മൂന്നോളം ഇരുചക്രവാഹനങ്ങൾ ഇവിടെ കുഴിയിൽ വീണു യാത്രക്കാർക്ക് ഗുരുതരമായി പരിക്കേറ്റിട്ടുണ്ട്. രാത്രികാലങ്ങളിൽ വെളിച്ചക്കുറവ് കാരണം ഈ കുഴികൾ കാണാൻ സാധിക്കാത്തത് സ്ഥിതി കൂടുതൽ അപകടകരമാക്കുന്നു.
+        </p>
+
+        <p>
+          ആയതിനാൽ, പൊതുജനങ്ങളുടെ ജീവനും സുരക്ഷയ്ക്കും ഭീഷണിയായി നിൽക്കുന്ന ഈ റോഡിലെ കുഴികൾ പൊതുമരാമത്ത് വകുപ്പ് (PWD) ഉദ്യോഗസ്ഥർ അടിയന്തിരമായി പരിശോധിച്ച്, പുതിയ ടാറിംഗ് നടത്തി റോഡ് പൂർണ്ണമായും ഗതാഗതയോഗ്യമാക്കണമെന്ന് വിനീതമായി അഭ്യർത്ഥിക്കുന്നു.
+        </p>
+      </div>
+    </div>
+
+    <!-- Closing & Signature -->
+    <div class="sign-area">
+      <div>
+        <div style="font-weight: 600;">വിശ്വസ്തതയോടെ,</div>
+        <div class="signature-line">
+          (കെ. ജെ. ജുവൽ / Jewel K Joy)<br>
+          അപേക്ഷകന്റെ ഒപ്പ് / Signature
+        </div>
+      </div>
+    </div>
+
+    <!-- Official Tracking Footer -->
+    <div class="footer-note">
+      CivicChain AI Public Grievance Document • Together for a Better Kerala • Govt. of Kerala Public Redressal
+    </div>
+
+  </div>
+
+</body>
+</html>

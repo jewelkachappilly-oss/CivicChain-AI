@@ -1,0 +1,58 @@
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Sensitive information
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+*.db-*
+
+# Build files
+dist/
+build/
+
+# Private uploads
+uploads/
+
+# Editor settings
+.idea/
+.vscode/
+
+# Academic documents
+*.pdf
+*.docx
+*.pptx
+
+# Logs
+*.log
+
+# Deployment settings
+.vercel/
+# Tesseract installation files
+backend/tesseract/
+*.exe
+*.dll
+
+# Local test data
+backend/test_paper.png
+
+# Python caches
+.pytest_cache/
+.mypy_cache/
+
+# Database journal files
+*.sqlite-wal
+*.sqlite-shm
+backend/7z_bin/
+backend/7z_full/
